@@ -14,7 +14,7 @@ All dependencies will be checked using CMake. If you do not install optional dep
 
 * Get the source code using Git:
 
-    git clone git@ankagit.anka.kit.edu:thz/inovesa.git
+    git clone git@github.com:Inovesa/Inovesa.git
 
 * Go to source directory
 
