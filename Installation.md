@@ -1,0 +1,39 @@
+# Install prerequisites
+
+* Install a C++ compiler that supports C++14
+* Install CMake
+
+All dependencies will be checked using CMake. If you do not install optional dependencies, cmake will tell you that according features will not be available in you build. For Debian the following command should do:
+
+    apt-get install cmake g++ libboost-dev libboost-system-dev libboost-filesystem-dev libboost-program-options-dev libclfft-dev libfftw3-dev libglew-dev libglfw3-dev libhdf5-dev libpng++-dev libxrandr-dev opencl-dev
+
+
+# Build
+
+## Quick variant
+
+* Get the source code using Git:
+
+    git clone git@ankagit.anka.kit.edu:thz/inovesa.git
+
+* Go to source directory
+
+    cd inovesa
+
+* Run CMake
+
+    cmake .
+
+* Compile the code
+
+    make
+
+# Test
+
+* To check which version you have just compiled, run
+
+    ./inovesa --version
+
+* To start Inovesa using a default configuration, just start it without any parameters:
+
+    ./inovesa
