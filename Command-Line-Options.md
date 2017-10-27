@@ -163,4 +163,4 @@ Beamline cutoff frequency (Hz)
 Accelerating Voltage (V) for one revolution
 
 ###  -w [ --WakeFunction ] arg
-File containing wake function. (Feature in development.)
+File containing wake function. (Feature [in development](https://github.com/Inovesa/Inovesa/issues/2).)
