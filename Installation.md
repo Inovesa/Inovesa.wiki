@@ -3,18 +3,29 @@
 * Install a C++ compiler that supports C++14
 * Install CMake
 
-All dependencies will be checked using CMake. If you do not install optional dependencies, cmake will tell you that according features will not be available in you build. For Debian the following command should do:
+All dependencies will be checked using CMake. If you do not install optional dependencies, cmake will tell you that according features will not be available in you build.
+
+For Debian the following command should do:
 
     apt-get install cmake g++ libboost-dev libboost-system-dev libboost-filesystem-dev libboost-program-options-dev libclfft-dev libfftw3-dev libglew-dev libglfw3-dev libhdf5-dev libpng++-dev libxrandr-dev opencl-dev
+
+On MacOS, Brew might be used to install the build requirements:
+
+    xcode-select --install
+    brew tap homebrew/versionsscience
+    brew update
+    brew install cmake boost gdb glew fftw glfw3 png++ hdf5
 
 
 # Build
 
 ## Quick variant
 
-* Get the source code using Git:
+* Get the source code
+  * Download an [Inovesa release](https://github.com/Inovesa/Inovesa/releases)
+  * Or check out the Git repository:
 
-    git clone git@github.com:Inovesa/Inovesa.git
+      git clone git@github.com:Inovesa/Inovesa.git
 
 * Go to source directory
 
