@@ -53,7 +53,20 @@ Always do zero padding up to 2^n
 Size of phase space (in q/p coordinates)
 
 ###  --PhaseSpaceShiftX arg (=0)
-Shift grid by X mesh points
+Shift grid by X mesh points. For example
+
+    $ inovesa --GridSize 4 --PhaseSpaceSize 3 --PhaseSpaceShiftX 0
+
+will result in four grid points at -1.5, -0.5, 0.5, and 1.5. Using
+
+    $ ./inovesa --GridSize 4 --PhaseSpaceSize 3 --PhaseSpaceShiftX 1
+
+the grid points will be at -2.5, -1.5, -0.5, and 0.5. To explicitly include 0, a possibility would be
+
+    $ ./inovesa --GridSize 4 --PhaseSpaceSize 3 --PhaseSpaceShiftX -0.5
+
+which results in four grid points at -1.0, 0.0, 1.0, and 2.0.
+
 
 ###  --PhaseSpaceShiftY arg (=0)
 Shift grid by Y mesh points
