@@ -45,6 +45,6 @@ On MacOS, Brew might be used to install the build requirements:
 
     ./inovesa --version
 
-* To start Inovesa using a default configuration, just start it without any parameters ("--gui" is optional but recommended, for Inovesa <v0.14.0, it is "--gui=True"):
+* To start Inovesa using a default configuration, just start it without any parameters. Starting from v0.14.0, state "--gui" for graphical output:
 
     ./inovesa --gui
