@@ -35,9 +35,9 @@ On MacOS, Brew might be used to install the build requirements:
 
     cmake .
 
-* Compile the code
+* Compile the code (-j for multi-treading, 4 is just an example for the number of threads)
 
-    make
+    make -j 4
 
 # Test
 
