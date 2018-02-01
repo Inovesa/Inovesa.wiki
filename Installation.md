@@ -1,3 +1,5 @@
+Inovesa is known to build on many Linux distributions (e.g. Arch, Debian, Ubuntu) as well as on recent MacOS releases. Windows compatibility is not tested.
+
 # Install prerequisites
 
 * Install a C++ compiler that supports C++14
