@@ -7,7 +7,7 @@
 
 # Citing
 * In most cases, it is best to cite [doi:10.1103/PhysRevAccelBeams.20.030704](https://doi.org/10.1103/PhysRevAccelBeams.20.030704). This paper explains the way Inovesa works and also links to the repository at GitHub.
-* When referring to the source code, [doi:10.5281/zenodo.1181722](https://doi.org/10.5281/zenodo.1181722) will always point to the latest release. At the same place, you can also find DOIs for every individual release.
+* When referring to the source code, [doi:10.5281/zenodo.597356](https://doi.org/10.5281/zenodo.597356) will always point to the latest release. At the same place, you can also find DOIs for every individual release.
 
 # Contributing
 * General information can be found in the [CONTRIBUTING.md](https://github.com/Inovesa/Inovesa/blob/master/CONTRIBUTING.md).
