@@ -11,12 +11,16 @@ For Debian the following command should do:
 
     apt-get install cmake g++ libboost-dev libboost-system-dev libboost-filesystem-dev libboost-program-options-dev libclfft-dev libfftw3-dev libglew-dev libglfw3-dev libhdf5-dev libpng++-dev libxrandr-dev opencl-dev
 
-On MacOS, Brew might be used to install the build requirements:
+On MacOS, [Brew](https://brew.sh/) might be used to install the build requirements:
 
     xcode-select --install
     brew tap homebrew/versionsscience
     brew update
     brew install cmake boost gdb glew fftw glfw3 png++ hdf5
+
+On Windows, [vcpkg](https://docs.microsoft.com/en-us/cpp/vcpkg) should do the job.
+
+    vcpkg install boost-filesystem boost-program-options boost-system fftw3 
 
 
 # Build
