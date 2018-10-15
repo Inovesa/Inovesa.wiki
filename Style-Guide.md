@@ -14,7 +14,9 @@ Files are named after the class they contain and put to the appropriate director
 
 ## Function / Methods
 
-Functions are **camelCased**. Private functions have two leading underscores, protected ones one leading underscore. The same applies for methods.
+Function names are **camelCased**. Private function names have two leading underscores, protected ones one leading underscore. The same applies for method names.
+
+Method names should reflect what they do; function names should reflect what they return.
 
 
 ## Variables
