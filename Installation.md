@@ -20,7 +20,10 @@ On MacOS, [Brew](https://brew.sh/) might be used to install the build requiremen
 
 On Windows, [vcpkg](https://docs.microsoft.com/en-us/cpp/vcpkg) should do the job.
 
-    vcpkg install boost-filesystem boost-program-options boost-system fftw3 
+    vcpkg install boost-filesystem boost-program-options boost-system fftw3
+
+Again, note that we only implement build tests for Linux. Last reports state that it can be rather hard to correctly resolve the dependencies on this system.
+
 
 
 # Build
