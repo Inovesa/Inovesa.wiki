@@ -31,12 +31,12 @@ Again, note that we only implement build tests for Linux. Last reports state tha
 ## Quick variant
 
 * Get the source code
-  * Download an [Inovesa release](https://github.com/Inovesa/Inovesa/releases)
-  * Or check out the Git repository:
+  * Download an [Inovesa release](https://github.com/Inovesa/Inovesa/releases), and extract it.
+  * For the development version, check out the Git repository:
 
-      git clone git@github.com:Inovesa/Inovesa.git
+    `git clone git@github.com:Inovesa/Inovesa.git`
 
-* Go to source directory
+* Go to source directory (e.g.):
 
     cd inovesa
 
@@ -44,16 +44,14 @@ Again, note that we only implement build tests for Linux. Last reports state tha
 
     cmake .
 
-* Compile the code (-j for multi-treading, 4 is just an example for the number of threads)
-
-    make -j 4
+* Compile the code.
+  `make -j 4`
+  (The flag `-j` is for multi-treaded compilation. In the example, four threads are used. Inovesa itself will be multi-threaded depending on the availability of OpenCL, independent from the number of threads used here.)
 
 # Test
 
 * To check which version you have just compiled, run
 
-    ./inovesa --version
+  `./inovesa --version`
 
-* To start Inovesa using a default configuration, just start it without any parameters. Starting from v0.14.0, state "--gui" for graphical output:
-
-    ./inovesa --gui
+* To start Inovesa using a default configuration, just start it without any parameters. Starting from v0.14.0, state "--gui" for graphical output: `./inovesa --gui`
