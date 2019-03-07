@@ -1,6 +1,6 @@
 # Getting started
 * [[Installation]]
-* [[Command Line Options]]
+* run `inovesa --help` for command line options
 
 # How To
 * [[Data Validity Check|HOWTO: Data Validity Check]]
