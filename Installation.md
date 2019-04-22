@@ -7,22 +7,26 @@ Inovesa is known to build on many Linux distributions (e.g. Arch, Debian, Ubuntu
 
 All dependencies will be checked using CMake. If you do not install optional dependencies, cmake will tell you that according features will not be available in you build.
 
-For Debian the following command should do:
+For **Debian** the following installs all dependencies, including the optional ones:
 
     apt-get install cmake g++ libboost-dev libboost-system-dev libboost-filesystem-dev libboost-program-options-dev libclfft-dev libfftw3-dev libglew-dev libglfw3-dev libhdf5-dev libpng++-dev libxrandr-dev opencl-dev
 
-On MacOS, [Brew](https://brew.sh/) might be used to install the build requirements:
+For **Fedora** installation of the most important packages is done using:
+
+    dnf install cmake gcc-c++ boost-devel fftw-devel hdf5-devel
+
+On **MacOS**, [Brew](https://brew.sh/) might be used to install all (including optional) dependencies. However, support for OpenCL and OpenGL is deprecated on MacOS.
 
     xcode-select --install
     brew tap homebrew/versionsscience
     brew update
     brew install cmake boost gdb glew fftw glfw3 png++ hdf5
 
-On Windows, [vcpkg](https://docs.microsoft.com/en-us/cpp/vcpkg) should do the job.
+On **Windows**, [vcpkg](https://docs.microsoft.com/en-us/cpp/vcpkg) should do the job.
 
     vcpkg install boost-filesystem boost-program-options boost-system fftw3
 
-Again, note that we only implement build tests for Linux. Last reports state that it can be rather hard to correctly resolve the dependencies on this system.
+Again, note that we only implement build tests for Linux. (The auto builds are using Ubuntu.) Last reports state that it can be rather hard to correctly resolve the dependencies on Windows systems. Especially the boost package in vcpkg seems to be troublesome.
 
 
 
