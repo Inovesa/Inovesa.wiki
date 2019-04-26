@@ -13,7 +13,7 @@ For **Debian** the following installs all dependencies, including the optional o
 
 For **Fedora** installation of the most important packages is done using:
 
-    dnf install cmake gcc-c++ boost-devel fftw-devel hdf5-devel
+    dnf install cmake gcc-c++ boost-devel fftw-devel hdf5-devel glew-devel
 
 On **MacOS**, [Brew](https://brew.sh/) might be used to install all (including optional) dependencies. However, support for OpenCL and OpenGL is deprecated on MacOS.
 
