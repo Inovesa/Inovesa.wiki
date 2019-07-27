@@ -24,9 +24,9 @@ On **MacOS**, [Brew](https://brew.sh/) might be used to install all (including o
 
 On **Windows**, [vcpkg](https://docs.microsoft.com/en-us/cpp/vcpkg) should do the job.
 
-    vcpkg install boost-filesystem boost-program-options boost-system fftw3
+    vcpkg install boost-filesystem boost-multi-array boost-program-options boost-system boost-test fftw3
 
-Again, note that we only implement build tests for Linux. (The auto builds are using Ubuntu.) Last reports state that it can be rather hard to correctly resolve the dependencies on Windows systems. Especially the boost package in vcpkg seems to be troublesome.
+Again, note that we only implement build tests for Linux. (The auto builds are using Ubuntu.) Last reports state that it can be rather hard to correctly resolve the dependencies on Windows systems.
 
 
 
