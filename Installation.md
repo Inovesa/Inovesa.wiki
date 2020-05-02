@@ -11,6 +11,10 @@ For **Debian** the following installs all dependencies, including the optional o
 
     apt-get install cmake g++ libboost-dev libboost-system-dev libboost-filesystem-dev libboost-program-options-dev libclfft-dev libfftw3-dev libglew-dev libglfw3-dev libhdf5-dev libpng++-dev libxrandr-dev opencl-dev
 
+For **Ubuntu 20.04** the following installs all dependencies, including the optional ones:
+
+    apt-get install cmake g++ libboost-dev libboost-system-dev libboost-filesystem-dev libboost-program-options-dev libclfft-dev libfftw3-dev libglew-dev libglfw3-dev libhdf5-dev libpng++-dev libxrandr-dev opencl-dev libxxf86vm-dev
+
 For **Fedora** installation of the most important packages is done using:
 
     dnf install cmake gcc-c++ boost-devel fftw-devel hdf5-devel glew-devel
