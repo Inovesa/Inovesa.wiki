@@ -9,11 +9,11 @@ All dependencies will be checked using CMake. If you do not install optional dep
 
 For **Debian** the following installs all dependencies, including the optional ones:
 
-    apt-get install cmake g++ libboost-dev libboost-system-dev libboost-filesystem-dev libboost-program-options-dev libclfft-dev libfftw3-dev libglew-dev libglfw3-dev libhdf5-dev libpng++-dev libxrandr-dev opencl-dev
+    apt-get install cmake g++ libboost-all-dev libclfft-dev libfftw3-dev libglew-dev libglfw3-dev libhdf5-dev libpng++-dev libxrandr-dev opencl-dev
 
 For **Ubuntu 20.04** the following installs all dependencies, including the optional ones:
 
-    apt-get install cmake g++ libboost-dev libboost-system-dev libboost-filesystem-dev libboost-program-options-dev libclfft-dev libfftw3-dev libglew-dev libglfw3-dev libhdf5-dev libpng++-dev libxrandr-dev opencl-dev libxxf86vm-dev
+    apt-get install cmake g++ libboost-all-dev libclfft-dev libfftw3-dev libglew-dev libglfw3-dev libhdf5-dev libpng++-dev libxrandr-dev opencl-dev libxxf86vm-dev
 
 For **Fedora** installation of the most important packages is done using:
 
@@ -42,11 +42,11 @@ Again, note that we only implement build tests for Linux. (The auto builds are u
   * Download an [Inovesa release](https://github.com/Inovesa/Inovesa/releases), and extract it.
   * For the development version, check out the Git repository:
 
-    `git clone git@github.com:Inovesa/Inovesa.git`
+    `git clone  https://github.com/Inovesa/Inovesa.git`
 
 * Go to source directory (e.g.):
 
-    cd inovesa
+    cd Inovesa
 
 * Run CMake
 
