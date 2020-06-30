@@ -42,15 +42,15 @@ Again, note that we only implement build tests for Linux. (The auto builds are u
   * Download an [Inovesa release](https://github.com/Inovesa/Inovesa/releases), and extract it.
   * For the development version, check out the Git repository:
 
-    `git clone  https://github.com/Inovesa/Inovesa.git`
+    `git clone  https://github.com/Inovesa/inovesa.git`
 
 * Go to source directory (e.g.):
 
-    cd Inovesa
+    `cd inovesa`
 
 * Run CMake
 
-    cmake .
+    `cmake .`
 
 * Compile the code.
   `make -j 4`
