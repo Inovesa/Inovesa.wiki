@@ -11,9 +11,13 @@ For **Debian** (11.x) the following installs all dependencies, including the opt
 
     apt install cmake g++ pkg-config libboost-all-dev libclfft-dev libfftw3-dev libglew-dev libglfw3-dev libhdf5-dev libopenimageio-dev libpng++-dev libxrandr-dev opencl-dev
 
-For **Ubuntu** (20.04 or 22.04) the following installs all dependencies, including the optional ones:
+For **Ubuntu** 20.04 the following installs all dependencies, including the optional ones:
 
     sudo apt install cmake g++ pkg-config libboost-all-dev libclfft-dev libfftw3-dev libglew-dev libglfw3-dev libhdf5-dev openimageio-dev libpng++-dev libxrandr-dev opencl-dev libxxf86vm-dev
+
+For **Ubuntu** 22.04 the following installs all dependencies, including the optional ones:
+
+    sudo apt install cmake g++ pkg-config libboost-all-dev libclfft-dev libfftw3-dev libglew-dev libglfw3-dev libhdf5-dev libopenimageio-dev libpng++-dev libxrandr-dev opencl-dev libxxf86vm-dev
 
 For **Fedora** installation of the most important packages is done using:
 
