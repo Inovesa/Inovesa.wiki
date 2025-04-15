@@ -67,3 +67,11 @@ Again, note that we only implement build tests for Linux. (The auto builds are u
   `./inovesa --version`
 
 * To start Inovesa using a default configuration, just start it without any parameters. Starting from v0.14.0, state "--gui" for graphical output: `./inovesa --gui`
+
+# OPENCL CPU runtime for intel
+
+To use OPENCL on the CPU (not integrated GPU) the `intel-oneapi-runtime-opencl` package is required.
+
+- Add the repositories following this link for [[yum/dnf]](https://www.intel.com/content/www/us/en/docs/oneapi/installation-guide-linux/2025-1/yum-dnf-004.html) or [[apt]](https://www.intel.com/content/www/us/en/docs/oneapi/installation-guide-linux/2025-1/apt-002.html)
+- Then install the package `intel-oneapi-runtime-opencl`. 
+- Compile Inovesa (if necessary: re-run cmake on a clean directory)
