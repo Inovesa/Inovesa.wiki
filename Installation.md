@@ -47,6 +47,8 @@ Again, note that we only implement build tests for Linux. (The auto builds are u
   * For the development version, check out the Git repository:
 
     `git clone  https://github.com/Inovesa/inovesa.git`
+    
+    * For the latest stable commits (non released) check the `master` branch (default is `develop`)
 
 * Go to source directory (e.g.):
 
